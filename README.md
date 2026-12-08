@@ -1,11 +1,11 @@
-# In-Silico Genome Architecture Mapping
+# *In-Silico* Genome Architecture Mapping
 Easy to use, wicked fast simulation of the <a href="https://www.nature.com/articles/nature21411"> Genome Architecture Mapping</a> assay. 
 <div align="center">
   <img src="https://github.com/lrburack/In-Silico-GAM/assets/121359508/f979f302-6257-401b-adff-af014bc27333">
 </div>
 
 <h2> Explore a range of experimental protocols </h2>
-In-Silico GAM can be easily configured to account for 
+*In-Silico* GAM can be easily configured to account for 
 <br></br>
 
 - homologous chromosomes
